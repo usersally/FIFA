@@ -1,17 +1,15 @@
-import React from "react";
-import players from "./components/players";
-import List from "./components/list";
-import "./index.css";
+import React from 'react';
+import PlayerList from './components/PlayerList.jsx';
 
-export default function App() {
+function App() {
   return (
-    <div className="container">
-      {players.map((player) => (
-        <List key={player.id} {...player} />
-      ))}
+    <div className="App">
+      <h1>Dalton Brothers</h1>
+      <PlayerList />
     </div>
   );
 }
 
+export default App;
 
 
