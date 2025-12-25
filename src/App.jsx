@@ -1,9 +1,10 @@
-import React from 'react';
-import PlayerList from './components/PlayerList.jsx';
+import React from "react";
+import "./index.css";
+import PlayerList from "./components/PlayerList";
 
 function App() {
   return (
-    <div className="App">
+    <div>
       <h1>Dalton Brothers</h1>
       <PlayerList />
     </div>
@@ -11,5 +12,3 @@ function App() {
 }
 
 export default App;
-
-
