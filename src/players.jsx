@@ -1,33 +1,39 @@
 const players = [
   {
-    id: "Number: 1",
     name: "Joe Dalton",
-    role: "Leader of the Dalton Brothers",
-    personality: "Aggressive and short-tempered",
-    image: "https://pbs.twimg.com/media/DYZ6jG3X0AAbhqD.jpg",
-  },
-  {
-    id: "Number: 2",
-    name: "William Dalton",
-    role: "Second brother",
-    personality: "Less aggressive, somewhat naive",
+    role: "Dalton Brothers",
+    nationality: "American",
+    jerseyNumber: 1,
+    age: 35,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz1N8p904-CdwC8oMCQeeLWBFa0uegROHQ5w&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQubuaXpvikKvHoOw3ixYVSDvQ9hTanYLg0rA&s",
   },
   {
-    id: "Number: 3",
     name: "Jack Dalton",
-    role: "third brother",
-    personality: "Calm but absolutly stupid",
+    role: "Dalton Brothers",
+    nationality: "American",
+    jerseyNumber: 2,
+    age: 33,
     image:
-      "https://assets.mycast.io/characters/jack-dalton-7872547-normal.jpg?1661445416",
+      "https://static.wikia.nocookie.net/xilam/images/8/85/Jack_Dalton_%28Opening%29_HD.jpg/revision/latest?cb=20230801125152",
   },
   {
-    id: "Number: 4",
+    name: "William Dalton",
+    role: "Dalton Brothers",
+    nationality: "American",
+    jerseyNumber: 3,
+    age: 30,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxwnJqeLSpYdUxcSf6LYSoPV-SQdl34VqwTg&s",
+  },
+  {
     name: "Averell Dalton",
-    role: "Tallest brother",
-    personality: "Very hungry and slow",
-    image: "https://i.scdn.co/image/ab67616d0000b273359c47b6926215c7235d9dc0",
+    role: "Dalton Brothers",
+    nationality: "American",
+    jerseyNumber: 4,
+    age: 28,
+    image: "https://vainkeurz.com/wp-content/uploads/2022/05/averell.png",
   },
 ];
+
 export default players;
