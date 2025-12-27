@@ -1,12 +1,12 @@
 import React from "react";
 import "./index.css";
-import PlayerList from "./components/PlayerList";
+import PlayersList from "./components/PlayersList";
 
 function App() {
   return (
-    <div>
+    <div className="conntain">
       <h1>Dalton Brothers</h1>
-      <PlayerList />
+      <PlayersList />
     </div>
   );
 }

@@ -6,10 +6,10 @@ export default function Player({ id, name, role, personality, image }) {
         alt={name}
         className="card-image"
         style={{
-          width: "100%",
           height: "auto",
           borderRadius: "15px",
           margin: "auto",
+          boxShadow: "-moz-initial",
         }}
       />
 

@@ -1,7 +1,7 @@
 import Player from "./player";
 import players from "../players";
 
-function PlayerList() {
+function PlayersList() {
   return (
     <div>
       {players.map((player) => (
@@ -17,4 +17,4 @@ function PlayerList() {
     </div>
   );
 }
-export default PlayerList;
+export default PlayersList;

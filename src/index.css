@@ -1,4 +1,14 @@
-.container {
+h1{
+  text-align: center;
+  text-decoration: underline;
+  font-style: italic;
+
+}
+
+
+
+
+/*.container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 30px;
@@ -7,7 +17,7 @@
   border-radius: 30px;
 }
 
-.card-body {
+/*.card-body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 10px;
