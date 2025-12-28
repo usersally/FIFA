@@ -1,6 +1,6 @@
 import React from "react";
 
-const Player = ({ name, role, nationality, jerseyNumber, age, imageUrl }) => {
+const Player = ({ name, role, nationality, jerseyNumber, age, image }) => {
   const cardStyle = {
     width: "350px",
     backgroundColor: "white",
@@ -52,14 +52,15 @@ const Player = ({ name, role, nationality, jerseyNumber, age, imageUrl }) => {
       style={cardStyle}
       onMouseEnter={(e) => {
         e.currentTarget.style.transform = "translateY(-5px)";
-        e.currentTarget.style.boxShadow = "0 6px 20px rgba(0, 0, 0, 0.15)";
+        e.currentTarget.style.boxShadow =
+          "0 0 8px #00aeffff, 0 0 16px #00aeffff, 0 0 32px rgba(103, 180, 235, 0.8)";
       }}
       onMouseLeave={(e) => {
         e.currentTarget.style.transform = "translateY(0)";
-        e.currentTarget.style.boxShadow = "0 4px 12px rgba(0, 0, 0, 0.1)";
+        e.currentTarget.style.boxShadow = "0 4px 12px rgba(80, 107, 174, 0.1)";
       }}
     >
-      <img src={imageUrl} alt={name} style={imageStyle} />
+      <img src={image} alt={name} style={imageStyle} />
       <div style={bodyStyle}>
         <h2 style={titleStyle}>{name}</h2>
         <ul style={listStyle}>
@@ -83,16 +84,6 @@ const Player = ({ name, role, nationality, jerseyNumber, age, imageUrl }) => {
       </div>
     </div>
   );
-};
-
-// Default props
-Player.defaultProps = {
-  name: "Unknown Player",
-  role: "No Team",
-  nationality: "Unknown",
-  jerseyNumber: 0,
-  age: 0,
-  imageUrl: "https://via.placeholder.com/350x400/CCCCCC/ffffff?text=No+Image",
 };
 
 export default Player;

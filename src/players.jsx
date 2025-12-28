@@ -1,7 +1,7 @@
 const players = [
   {
     name: "Joe Dalton",
-    role: "Dalton Brothers",
+    role: "Leader of the Dalton Brothers",
     nationality: "American",
     jerseyNumber: 1,
     age: 35,
@@ -10,16 +10,16 @@ const players = [
   },
   {
     name: "Jack Dalton",
-    role: "Dalton Brothers",
+    role: "Second brother",
     nationality: "American",
     jerseyNumber: 2,
     age: 33,
     image:
-      "https://static.wikia.nocookie.net/xilam/images/8/85/Jack_Dalton_%28Opening%29_HD.jpg/revision/latest?cb=20230801125152",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5ah9VGCrpmVZM-FqZeMPYVnjnjtp0C0vFtA&s",
   },
   {
     name: "William Dalton",
-    role: "Dalton Brothers",
+    role: "Third brother",
     nationality: "American",
     jerseyNumber: 3,
     age: 30,
@@ -28,7 +28,7 @@ const players = [
   },
   {
     name: "Averell Dalton",
-    role: "Dalton Brothers",
+    role: "Youngest and tallest brother",
     nationality: "American",
     jerseyNumber: 4,
     age: 28,
